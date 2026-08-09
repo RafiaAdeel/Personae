@@ -1,0 +1,36 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / API keys
+.env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+
+# Frontend build
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Django database
+*.sqlite3
+# ML model files
+backend/ml/models/*.keras
+backend/ml/models/*.h5
+backend/ml/models/*.pt
+backend/ml/models/*.pkl
+backend/ml/models/*.tflite
+backend/ml/models/*.task
